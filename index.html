@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Antrean Pasien - Tugas UAS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sistem Manajemen Antrean Pasien</h1>
+        <p>Implementasi Struktur Data Single Linked List & Sorting</p>
+    </header>
+
+    <main class="container">
+        <section class="form-section">
+            <h2>Daftar Pasien Baru (Insert Tail)</h2>
+            <form id="formPasien">
+                <div class="form-group">
+                    <label for="nama">Nama Pasien:</label>
+                    <input type="text" id="nama" required placeholder="Masukkan nama pasien">
+                </div>
+                
+                <div class="form-group">
+                    <label for="usia">Usia:</label>
+                    <input type="number" id="usia" required placeholder="Contoh: 25">
+                </div>
+
+                <div class="form-group">
+                    <label for="urgensi">Tingkat Urgensi:</label>
+                    <select id="urgensi" required>
+                        <option value="3">Biasa (Hijau)</option>
+                        <option value="2">Darurat Ringan (Kuning)</option>
+                        <option value="1">Gawat Darurat / Priority (Merah)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-tambah">Tambah ke Antrean</button>
+            </form>
+        </section>
+
+        <section class="queue-section">
+            <div class="action-buttons">
+                <button id="btnPanggil" class="btn-panggil">Panggil Antrean Berikutnya</button>
+                <button id="btnUrutkan" class="btn-urut">Urutkan Berdasarkan Urgensi</button>
+            </div>
+
+            <h2>Visualisasi Antrean (Linked List):</h2>
+            <div id="containerAntrean" class="queue-container">
+                <p class="empty-text">Belum ada pasien di dalam antrean.</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
